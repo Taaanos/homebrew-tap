@@ -13,15 +13,15 @@ cask "fyluro" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Fyluro.app"
 
   # The build has no Developer ID, so Gatekeeper blocks it while the quarantine mark is on it.
   # Homebrew sets the mark on each download; this removes it from the app only.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Fyluro.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Fyluro.app"]
   end
 
   zap trash: [
