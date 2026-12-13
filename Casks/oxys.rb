@@ -1,6 +1,6 @@
 cask "oxys" do
-  version "1.0.0"
-  sha256 "ee534622621c2195664c479fb33889d366f542cd1181bf84a28aab16a8103453"
+  version "1.1.0"
+  sha256 "56e8f7ca305a88b8ca790f0fd83f0214183ffd206ec01809f3bc9539671b4ccb"
 
   url "https://github.com/Taaanos/oxys/releases/download/v#{version}/Oxys.zip"
   name "Oxys"
