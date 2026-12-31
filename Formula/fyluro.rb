@@ -1,8 +1,8 @@
 class Fyluro < Formula
   desc "Verified media offload CLI for camera cards"
   homepage "https://github.com/Taaanos/fyluro"
-  url "https://github.com/Taaanos/fyluro/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "b39b17af325d884ce6d5b79303d60c205866ed3f7c482f0db487599467e8fc33"
+  url "https://github.com/Taaanos/fyluro/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "8e323bf016677ffc61b928c7df58884e762e6e52f063085c9b361b35519ccba8"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64

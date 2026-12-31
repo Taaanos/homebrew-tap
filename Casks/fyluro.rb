@@ -1,11 +1,11 @@
 cask "fyluro" do
-  version "0.8.0"
-  sha256 "72e0f6bee9234b8b6bcd0c537e1470a8a2a81015056247bfa5241265d86e5481"
+  version "1.0.0"
+  sha256 "d4dd5133415e2e95c7e8e9126547afa9a2a6b6eb5aa58aa70992ecdf0f93f78c"
 
   url "https://github.com/Taaanos/fyluro/releases/download/v#{version}/Fyluro-#{version}-macos-arm64.zip"
   name "Fyluro"
   desc "Verified media offload app for camera cards"
-  homepage "https://github.com/Taaanos/fyluro"
+  homepage "https://fyluro.thanosam.com"
 
   livecheck do
     url :url
